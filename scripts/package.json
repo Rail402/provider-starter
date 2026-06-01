@@ -1,0 +1,17 @@
+{
+  "name": "rail402-provider-scripts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "flow": "tsx test-payment-flow.ts"
+  },
+  "dependencies": {
+    "@rail402/x402": "^0.1.0",
+    "viem": "^2.50.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
